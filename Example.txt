@@ -1,0 +1,2 @@
+This is an example of writing to a file.
+We are writing content into a file using write().
